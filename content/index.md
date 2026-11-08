@@ -9,7 +9,7 @@ No ambiente acadêmico aprendendo a ser pesquisador, eu vi o quão é difícil r
 Bom não é isso que você têm aqui então se prepare para o pior
 
 Mastodon: [t4o](https://organica.social/@t4o)
-Arena: [t4o](https://www.are.na/t4o/anarcho-monarchism)
+Arena: [t4o](https://www.are.na/t4o)
 Pesquisa: [Oficina](https://oficina.thiago.wiki.br)
 
 %%

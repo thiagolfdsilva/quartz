@@ -4,6 +4,12 @@ title: Welcome
 
 > "Quem trabalha com a porta aberta recebe todo tipo de interrupção, mas ocasionalmente vê sinais do que é o mundo e o que pode ser importante" - Richard Hemming (tradução própria)
 
+No ambiente acadêmico aprendendo a ser pesquisador, eu vi o quão é difícil revisar um texto até estar apresentável, e depois disso todo o trabalho envolvido em fazer uma revisão por pares. Que quando a gente lê algo, na academia ou na internet, é surpreendente o quanto esforço e tempo foi colocado em um texto para ficar polido.
+
+Bom não é isso que você têm aqui então se prepare para o pior
+
+Mastodon: [t4o](https://organica.social/@t4o)
+Arena: [t4o](https://www.are.na/t4o/anarcho-monarchism)
 Pesquisa: [Oficina](https://oficina.thiago.wiki.br)
 
 %%

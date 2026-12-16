@@ -21,10 +21,13 @@ Gosto da ideia de que a internet seja como um caminho chinês, que você explora
 ### Makerspaces e similares
 
 [Serpica Naro](https://serpicanaro.com/) - Na Italia, voltado para moda
+
 [Open Source Ecology](https://www.opensourceecology.org/) - Blueprints for civilization
 
 ### Broader Systems Thinking things
 
 [Zardini Lab](https://zardini.mit.edu/join/?utm_source=gemini#:~:text=Driven%20by%20societal%20challenges%2C%20the%20goal%20of,engineering%2C%20game%20theory%2C%20and%20applied%20category%20theory.) - At MIT
+
 [Metta Tropical](https://mettatropical.com.br/) - comunidade experimental de transformação, investigação e prática 
+
 [Solarpunk Brasil](https://www.solarpunkbrasil.org/) - Entidade Estudantil na UFABC

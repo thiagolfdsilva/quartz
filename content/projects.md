@@ -2,19 +2,21 @@
 title: Projetos
 ---
 
-# Próprios
+Ideias que venho explorando
 
-Ideias que eu teria interesse em desenvolver pessoalmente, e coloco aqui para ver se existe interesse público
+## Refeição vegana completa em pó
+
+Eu costumava utilizar [Huel](https://huel.com) quando estava fora do país, feito para substituir refeições com perfil nutricional completo. No Brasil é proibitivo importar, mas eu acho que seria um país que teria muita facilidade em produzir.
+
+Além disso, venho explorando a possibilidade de como seria possível em uma sociedade industrial avançada produzir em lotes sem precisar de montar uma empresa, em um modelo mais similar a um financiamento coletivo contínuo e transparente.
+
+[Ver o projeto: refeição em pó, um lote por vez](https://projetos.t4o.dev.br/refeicao-em-po/index.html)
 
 ## Infraesturutra Metrada
 
 Parte da ideia de que deveria existir uma forma de pagar somente pelo que usa pela maioria dos serviços de tecnologia, como IA e armazenamento. E a partir disso, seria possível fazer uma estrutura simples na qual você têm calendário, agenda, notas, e todo tipo de serviço em software livre com infraestrutura que você mesmo paga.
 
 O pix torna os pagamentos muito convenientes. Existem provedores nos quais com R\$1/mês se armazena 50GB. IAs abertas cobram às vezes menos de um centavo por mensagem. Seria possível ter uma experiẽncia de internet sem anúncios e com soberania de dados por muito menos de R\$5/mês.
-
-# Coletivos
-
-Projetos que teriam que ser desenvolvidos coletivamente. Então eu deixo aqui para caso alguém tenha interesse, posso colaborar com a parte técnica.
 
 ## Martelo de Areia
 
